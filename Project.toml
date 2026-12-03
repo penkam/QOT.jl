@@ -1,0 +1,24 @@
+name = "QOT"
+uuid = "2a674818-3260-4976-8a66-c3abd28f5f3b"
+version = "0.1.0"
+authors = [
+    "Geneviève Dusson",
+    "Camille Hernandez",
+    "Étienne Obermeyer",
+    "Maximilian Penka"
+]
+
+[workspace]
+projects = [
+    "test",
+    "notebooks",
+]
+
+[deps]
+Hypatia = "b99e6be6-89ff-11e8-14f8-45c827f4f8f2"
+JuMP = "4076af6c-e467-56ae-b986-b466b2749572"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
+
+[compat]
+julia = "1.13"
